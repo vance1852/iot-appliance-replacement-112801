@@ -1,0 +1,54 @@
+{
+  "models": {
+    "A": {
+      "port": "P",
+      "min_run_s": 30
+    },
+    "B": {
+      "port": "Q",
+      "min_run_s": 35
+    },
+    "T": {
+      "port": "P",
+      "min_run_s": 15
+    }
+  },
+  "homes": {
+    "H1": "P",
+    "H2": "Q"
+  },
+  "reserves": {
+    "T11": {
+      "model": "T",
+      "branch": "B1"
+    }
+  },
+  "stations": {
+    "S1": {
+      "accept": [
+        "washer"
+      ]
+    },
+    "S2": {
+      "accept": [
+        "cooler"
+      ]
+    }
+  },
+  "rules": {
+    "subsidy_requires": [
+      "eligible_new_install",
+      "eligible_old_accepted",
+      "same_case"
+    ],
+    "can_take_before_install_if": [
+      "resident_accepted_temporary"
+    ]
+  },
+  "device_channels": [
+    "desk",
+    "recycler",
+    "scanner",
+    "tester"
+  ]
+}
